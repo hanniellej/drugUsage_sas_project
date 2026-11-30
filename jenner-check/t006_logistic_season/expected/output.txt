@@ -1,0 +1,63 @@
+                                                   The Jenner System               04:36 Monday, November 30, 2026     1
+
+                                                 The LOGISTIC Procedure
+                                                   Model Information             
+
+                                      Data Set                   WORK.MYDATA     
+                                      Response Variable          season          
+                                      Number of Response Levels  2               
+                                      Model                      binary logit    
+                                      Optimization Technique     Fisher's scoring
+
+                                         Number of Observations Read        46
+                                         Number of Observations Used        31
+
+                                                    Response Profile            
+                                           Probability modeled is season='1'    
+
+                                        Ordered Value  season    Total Frequency
+                                        -------------  --------  ---------------
+                                                    1  0                      20
+                                                    2  1                      11
+
+                                               Model Convergence Status           
+
+                                     Convergence criterion (GCONV=1E-8) satisfied.
+
+                                                 Model Fit Statistics                
+
+                                  Criterion  Intercept Only  Intercept and Covariates
+                                  ---------  --------------  ------------------------
+                                  AIC                42.324                    43.350
+                                  SC                 43.758                    46.218
+                                  -2 Log L           40.324                    39.350
+
+                                         Testing Global Null Hypothesis: BETA=0      
+
+                                   Test              Chi-Square        DF  Pr > ChiSq
+                                   ----------------  ----------  --------  ----------
+                                   Likelihood Ratio      0.9745         1      0.3236
+                                   Score                 0.9328         1      0.3341
+                                   Wald                  0.9036         1      0.3418
+
+                                       Analysis of Maximum Likelihood Estimates                       
+
+                 Parameter                   DF  Estimate  Standard Error  Wald Chi-Square  Pr > ChiSq
+                 --------------------  --------  --------  --------------  ---------------  ----------
+                 Intercept                    1   -0.0883          0.6359           0.0193      0.8895
+                 totalamountreimburse         1  -4.95E-5        5.206E-5           0.9036      0.3418
+
+                                                  Odds Ratio Estimates                      
+
+                                                                  95% Wald Confidence Limits
+                            Effect                Point Estimate                            
+                            --------------------  --------------  ------------  ------------
+                            totalamountreimburse           1.000         1.000         1.000
+
+                             Association of Predicted Probabilities and Observed Responses
+
+                             Percent Concordant      60.5  Somers' D     0.209
+                             Percent Discordant      39.5  Gamma         0.209
+                             Percent Tied             0.0  Tau-a         0.099
+                             Pairs                    220  c             0.605
+

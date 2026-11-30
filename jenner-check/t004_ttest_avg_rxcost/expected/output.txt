@@ -1,0 +1,31 @@
+                                                Avg Rx Cost FFS and MCO            04:36 Monday, November 30, 2026     1
+
+                                                  The TTEST Procedure
+                                                 Variable:  avg_rxcost
+
+               utilizationtype  Method                N      Mean   Std Dev   Std Err   Minimum   Maximum
+               ---------------  -------------  --------  --------  --------  --------  --------  --------
+               FFSU                                  26   20.8744   22.2219    4.3581         0   69.5927
+               MCOU                                  34   15.4334   18.9775    3.2546         0   61.1054
+               Diff (1-2)       Pooled                     5.4410   20.4392    5.3249                    
+               Diff (1-2)       Satterthwaite              5.4410              5.4392                    
+
+                                                            95% CL Mean                  95% CL Std Dev
+               utilizationtype  Method             Mean     Lower     Upper   Std Dev     Lower     Upper
+               ---------------  -------------  --------  --------  --------  --------  --------  --------
+               FFSU                             20.8744   11.8987   29.8500   22.2219   17.4277   30.6753
+               MCOU                             15.4334    8.8118   22.0549   18.9775   15.3068   24.9796
+               Diff (1-2)       Pooled           5.4410   -5.2180   16.1000   20.4392   17.3024   24.9757
+               Diff (1-2)       Satterthwaite    5.4410   -5.4890   16.3710                              
+
+                                 Method         Variances        DF   t Value  Pr > |t|
+                                 -------------  ---------  --------  --------  --------
+                                 Pooled         Equal            58      1.02    0.3111
+                                 Satterthwaite  Unequal      49.093      1.00    0.3221
+
+                                                 Equality of Variances              
+
+                                    Method      Num DF    Den DF   F Value    Pr > F
+                                    --------  --------  --------  --------  --------
+                                    Folded F        25        33      1.37    0.3919
+

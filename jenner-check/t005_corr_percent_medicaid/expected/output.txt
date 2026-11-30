@@ -1,0 +1,25 @@
+                                                  Correlation Analysis             04:36 Monday, November 30, 2026     1
+
+                                                   The CORR Procedure
+
+                             2  Variables:  totalamountreimbursed percentMedicaidReimbursed
+
+
+                                                   Simple Statistics
+
+           Variable                          N         Mean     Std Dev         Sum     Minimum      Maximum
+
+           totalamountreimbursed            60  10392.82633  8320.57707      623570   274.42000  29374.98000
+           percentMedicaidReimbursed        60     35.46567    31.87992        2128     0.00000     94.55122
+
+
+                                       Pearson Correlation Coefficients, N = 60
+                                              Prob > |r| under H0: Rho=0
+
+                                                 totalamountreimbursed  percentMedicaidReimbursed
+
+                      totalamountreimbursed                    1.00000                    0.12362
+                                                                                           0.3467
+
+                      percentMedicaidReimbursed                0.12362                    1.00000
+                                                                0.3467

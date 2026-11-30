@@ -1,0 +1,15 @@
+                   Descriptive Statistics  for the Total Amount of Money Reimbursed for Drug in 2017                   1
+                                                                                   04:36 Monday, November 30, 2026
+
+                                                The UNIVARIATE Procedure
+                                            Variable:  totalamountreimbursed
+
+                                               Basic Statistical Measures
+ 
+                                     Location                    Variability
+
+                                 Mean     10392.83     Std Deviation               8321
+                                 Median    9453.92     Variance                69232003
+                                 Mode           .      Range                      29101
+                                                       Interquartile Range        10903
+

@@ -1,0 +1,15 @@
+DATA projectdata ;
+SET work.sdued2017 ;
+KEEP medicaidamountreimbursed utilizationtype numberofprescriptions ;
+run ;
+DATA mydata ;
+SET projectdata ;
+*create a variable to calculate average rx cost ;
+avg_rxcost = medicaidamountreimbursed / numberofprescriptions ;
+run;
+PROC ttest sides=2 alpha=0.05 data=mydata plots=none ;
+title 'Avg Rx Cost FFS and MCO' ;
+*run t test to look for significant difference between FFS and MCO ;
+var avg_rxcost ;
+class utilizationtype ;
+run ;

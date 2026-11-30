@@ -1,0 +1,19 @@
+                                       One sided t test percent capitated claims                                       1
+                                                                                   04:36 Monday, November 30, 2026
+
+                                                  The TTEST Procedure
+                                                   Variable:  pct_cap
+
+                                      N      Mean   Std Dev   Std Err   Minimum   Maximum
+                               --------  --------  --------  --------  --------  --------
+                                     14    0.6934    0.4550    0.1216    0.2825    1.8868
+
+                                            95% CL Mean                  95% CL Std Dev
+                                   Mean     Lower     Upper   Std Dev     Lower     Upper
+                               --------  --------  --------  --------  --------  --------
+                                 0.6934    -Infty    0.9087    0.4550    0.3298    0.7330
+
+                                                    DF   t Value    Pr < t
+                                              --------  --------  --------
+                                                    13    -35.42    <.0001
+

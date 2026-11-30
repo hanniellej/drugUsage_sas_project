@@ -1,0 +1,10 @@
+                               Descriptive statistics for suppression of drug used in 2017                             1
+                                                                                   04:36 Monday, November 30, 2026
+
+                                                   The FREQ Procedure
+
+                                                                     Cumulative    Cumulative
+                        suppressionused    Frequency    Percent     Frequency      Percent
+                        ------------------------------------------------------------------------
+                        False                     42     70.00           42        70.00
+                        True                      18     30.00           60       100.00

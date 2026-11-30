@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_means_by_utilizationtype",
+  "source_file": "drugusage_project_code.sas",
+  "source_blob_sha": "22b0f9828945ed499d9b90215f0225ed12dc79c1",
+  "source_commit": "1ce05458d4e4deefb71aa29da8bece8f6d59e01f",
+  "notes": "PROC MEANS by utilizationtype; sample rows replace sdued2017 read"
+}
