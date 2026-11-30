@@ -1,0 +1,38 @@
+1          options obs=100; /* cap input rows for the captured run */
+NOTE: Option OBS changed to 100.
+2
+3          /* sample rows standing in for the sdued2017 State Drug Utilization file */
+4          data work.sdued2017;
+5            length utilizationtype $4 state $2 suppressionused $5;
+6            input utilizationtype state suppressionused numberofprescriptions
+7                  totalamountreimbursed medicaidamountreimbursed
+8                  nonmedicaidamountreimbursed quarter;
+9            datalines;
+70         ;
+71         run;
+NOTE: DATA WORK.SDUED2017
+
+NOTE: Processing inline DATALINES (60 lines)
+
+NOTE: The data set WORK.SDUED2017 has 60 observations and 8 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+72
+73         data drugUtilisation;
+74         set work.sdued2017 ;
+75         run;
+NOTE: DATA WORK.DRUGUTILISATION
+
+
+NOTE: There were 60 observations read from the data set WORK.SDUED2017.
+NOTE: The data set WORK.DRUGUTILISATION has 60 observations and 8 variables.
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+76         proc freq data=drugUtilisation order=freq ;
+77         title' Descriptive statistics for suppression of drug used in 2017';
+78         tables suppressionused;
+79         run;
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.

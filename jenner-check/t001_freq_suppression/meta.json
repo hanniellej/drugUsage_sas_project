@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_freq_suppression",
+  "source_file": "drugusage_project_code.sas",
+  "source_blob_sha": "22b0f9828945ed499d9b90215f0225ed12dc79c1",
+  "source_commit": "1ce05458d4e4deefb71aa29da8bece8f6d59e01f",
+  "notes": "PROC FREQ on suppressionused; sdued2017 read replaced by 60 sample rows with the same column names"
+}

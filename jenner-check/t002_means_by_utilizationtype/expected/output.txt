@@ -1,0 +1,15 @@
+                Descriptive statistics of Number of Drug Prescription in 2017 group by utilization Type                1
+                                                                                   04:36 Monday, November 30, 2026
+
+                                                  The MEANS Procedure
+
+                                       Analysis Variable : numberofprescriptions
+
+                                   N
+              utilizationtype    Obs     N            Mean         Std Dev         Minimum         Maximum
+              --------------------------------------------------------------------------------------------
+              FFSU                26    26     216.8076923     116.5723875      25.0000000     390.0000000
+
+              MCOU                34    34     220.4705882     101.6801984      53.0000000     386.0000000
+              --------------------------------------------------------------------------------------------
+

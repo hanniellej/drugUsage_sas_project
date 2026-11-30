@@ -1,0 +1,16 @@
+DATA projectdata ;
+SET work.sdued2017 ;
+KEEP totalamountreimbursed quarter ;
+where quarter ~= 2 ;
+run ;
+DATA mydata ;
+SET projectdata ;
+*create a binary variable for season ;
+if quarter = 1 then season = 1 ;
+if quarter = 3 then season = 0 ;
+run ;
+PROC logistic data=mydata ;
+model season (event = '1') = totalamountreimbursed ;
+where totalamountreimbursed >= 0 ;
+*logistic regression for effect of season on total amount ;
+run ;
